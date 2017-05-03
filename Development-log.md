@@ -9,7 +9,7 @@
 18           | USART print 函数开发                              | -start
 17           | USART接口配置函数(各项测试ok)                      | 20h
 07           | USART接口驱动开发                                 | -start
-07           | SPI接口管理器第二个版本                            | -pause.(太复杂、需要新的思路)
+07           | SPI接口管理器第三个版本                            | -pause.(太复杂、需要新的思路)
 **January**  | .                                                | .
 30           | 正式将本项目放入GitHub                             | 02h.(AVR_build-1019 or v1.1.0.20170113_alpha)
 21           | SPI接口管理器第二个版本                            | -ing
