@@ -12,4 +12,5 @@ Here, you will see detail informations about the Atmega16-platform I created.<br
 # Contents
 • Sources<br>
 • hardware<br>
-• lessons(test documents)<br>
+• experiments<br>
+• documents<br>
